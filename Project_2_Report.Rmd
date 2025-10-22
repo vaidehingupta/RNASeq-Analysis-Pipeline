@@ -1,0 +1,36 @@
+---
+title: "Project_2_Report"
+output: html_document
+---
+
+#Introduction
+
+What is the biological background of the study?
+
+To look at the role of TYK2 KO during pancreatic lineage differentiation.
+
+Why was the study performed?
+
+Why did the authors use the bioinformatic techniques they did?
+
+#Methods
+
+
+#Multi-QC Report Evaluation
+
+
+#Read and Filtering the Counts Matrix
+
+```{r}
+library(DESeq2)
+library(tidyverse)
+```
+
+```{r}
+counts <- as.matrix(read.csv("verse_concat.csv", row.names='gene'))
+
+head(counts)
+dim(counts)
+```
+
+
